@@ -17,7 +17,7 @@ const addSchool = async (req, res) => {
 
 // for /GET-listSchools
 const getSchools = async (req, res) => {
-    const {latitude, longitude} = req.body; 
+    const {latitude, longitude} = req.query; 
     let distances = [];
     try {
         const schools = await getAllSchools();
